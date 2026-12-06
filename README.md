@@ -1,2 +1,3 @@
-# Atlas 2.0 – 0.3
-Vooraf berekende vervormde gebieden; Canvas, kralenkettingen en soortlabels. Geometrische oppervlaktecontrole: 17469 gebieden, maximale relatieve afwijking 3.32e-11. De gedeelde omkeerbare vervorming behoudt oppervlakte en voorkomt overlap mathematisch; geen afzonderlijke polygon-intersectietest. iPad-test nog nodig.
+Atlas of Life 2.0 v0.4
+
+Lepidoptera prototype. Rounded, separated precomputed regions; piecewise area-preserving shears; species search centers and labels the selected species. Replace all files including data.
