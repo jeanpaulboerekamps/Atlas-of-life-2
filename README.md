@@ -1,1 +1,1 @@
-Versie 0.5: vervang alleen index.html; behoud data uit 0.4. Experimentele superfamilie-indeling, niet extern geverifieerd; onbekende families apart. Geometrie wordt bij laden berekend. Geen volledige oppervlakte- of overlapcontrole.
+Atlas 2.0 v0.6 — vervang uitsluitend index.html. Behoud data van v0.4. Convexe oppervlaktepartitie, geneste contouren, bestaande voorlopige superfamilies. Browserberekening; oppervlakte na afronding niet exact gegarandeerd.
