@@ -1,2 +1,3 @@
-# Atlas of Life 2.0 – prototype 0.1
-Static GitHub Pages prototype using the supplied November 3 snapshot. Upload index.html and data folder to main, enable Pages from main / root. Canvas rectangular proportional layout, family/genus navigation, species points, lazy family data and search. Not yet organic, WebGL, personal overlay or full atlas. Seven species in synthetic other-family group omitted. No live taxonomy refresh. Metrics are browser timings, not comparative benchmarks.
+# Atlas of Life 2.0 – 0.2
+
+Lepidoptera prototype. Canvas, pinch/pan, wheel, progressive nested detail, search. Publish root via GitHub Pages.
