@@ -1,3 +1,1 @@
-Atlas of Life 2.0 v0.4
-
-Lepidoptera prototype. Rounded, separated precomputed regions; piecewise area-preserving shears; species search centers and labels the selected species. Replace all files including data.
+Versie 0.5: vervang alleen index.html; behoud data uit 0.4. Experimentele superfamilie-indeling, niet extern geverifieerd; onbekende families apart. Geometrie wordt bij laden berekend. Geen volledige oppervlakte- of overlapcontrole.
