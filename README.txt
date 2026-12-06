@@ -1,0 +1,4 @@
+Atlas 2.0 0.7 – experimental update
+Replace index.html. Existing data remains unchanged.
+For additional taxonomic grouping create .github/workflows/taxonomy.yml in GitHub and paste the supplied YAML. Run Actions > Atlas 0.7 taxonomy > Run workflow. It generates data/lineage.json. If GitHub Pages does not rebuild after the bot commit, manually trigger the Pages deployment or make a normal commit.
+Without the index the existing provisional superfamily grouping remains active. With it, intermediate ranks between family and genus are grouped recursively; species within genera are ordered by lineage. Ranks above superfamily are not yet grouped across wings, and subspecies are not separate beads. Existing species snapshot is retained. The live archive download and iPad rendering have not been tested. Geometry is still calculated in the browser. Wing shape and final visible area ratios require visual and numerical validation.
